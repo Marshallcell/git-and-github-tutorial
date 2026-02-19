@@ -1,0 +1,14 @@
+p {
+    font-size: 30px;
+    animation: pointbreak 1000ms infinite
+}
+
+@keyframes pointbreak {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(17px);
+    }
+    
+}
